@@ -1,6 +1,6 @@
 # CyberTender Radar KPI Snapshot
 
-Generated: 2026-12-03T07:31:33.619314Z
+Generated: 2026-12-04T14:57:38.511389Z
 
 ## Revenue
 
