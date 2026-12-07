@@ -1,6 +1,6 @@
 # CyberTender Radar Daily Sales Packet
 
-Generated: 2026-12-04T14:54:54.898371Z
+Generated: 2026-12-07T19:42:19.845107Z
 
 ## Revenue Target
 
@@ -25,7 +25,7 @@ Generated: 2026-12-04T14:54:54.898371Z
 - Cyber Security Services 3 from Government Commercial Agency: GBP 800.0m, deadline 2029-02-11. Use for Cyber, Framework, SME-friendly suppliers.
 - IT and Cyber Security Services from Procurement Assist Limited c/o Integrated Facilities Management Bolton Ltd (iFM Bolton): GBP 75.0m, deadline 2029-05-31. Use for Cyber, Framework, SME-friendly suppliers.
 - Cybersecurity Innovation for Cyberinfrastructure (CICI) from U.S. National Science Foundation: Grant value varies, deadline 2027-01-20. Use for Cyber, Network, Grant suppliers.
-- Cornwall College Camborne - Trevithick Court Windows and Doors from Cornwall College: GBP 100k, deadline not specified. Use for Managed IT, SME-friendly suppliers.
+- Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS) from U.S. National Science Foundation: Grant value varies, deadline 2027-04-05. Use for Cyber, Grant suppliers.
 
 ## Outreach State
 
@@ -59,7 +59,7 @@ Generated: 2026-12-04T14:54:54.898371Z
 
 ## Follow-Ups Due
 
-- No follow-ups due on 2026-12-04.
+- No follow-ups due on 2026-12-07.
 
 ## Next Manual Move
 
