@@ -1,6 +1,6 @@
 # CyberTender Radar Daily Sales Packet
 
-Generated: 2026-12-07T19:42:19.845107Z
+Generated: 2026-12-08T18:34:55.671003Z
 
 ## Revenue Target
 
@@ -59,7 +59,7 @@ Generated: 2026-12-07T19:42:19.845107Z
 
 ## Follow-Ups Due
 
-- No follow-ups due on 2026-12-07.
+- No follow-ups due on 2026-12-08.
 
 ## Next Manual Move
 
